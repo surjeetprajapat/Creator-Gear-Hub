@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { ArrowDown, Camera, Lightbulb, Mic, Smartphone, Menu, X, Search, MessageCircle } from "lucide-react";
+import { Analytics } from "@vercel/analytics/react";
 import ProductCard from "./components/ProductCard";
 import TrustSection from "./components/TrustSection";
 import { collections as initialCollections, Product } from "./data";
@@ -311,6 +312,7 @@ export default function App() {
         <MessageCircle className="w-6 h-6" />
         <span className="font-semibold text-base md:inline hidden tracking-wide">Chat with us</span>
       </a>
+      <Analytics />
       </div>
     </div>
   );
